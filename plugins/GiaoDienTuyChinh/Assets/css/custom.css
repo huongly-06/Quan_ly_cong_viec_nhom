@@ -1,0 +1,298 @@
+/* 
+   GiaoDienTuyChinh – custom.css (Slate / Navy / Gold)
+    */
+:root {
+  --nen: #f4f5f7;
+  --the: #ffffff;
+  --navy: #1b2438;
+  --navy-2: #2a3552;
+  --vang: #b8893b;
+  --vang-nhat: #f6efe0;
+  --teal: #2f7f86;
+  --do: #a94442;
+  --chu: #1f2937;
+  --chu-phu: #6b7280;
+  --vien: #e1e4ea;
+  --bong: 0 1px 3px rgba(16, 24, 40, .08), 0 4px 14px rgba(16, 24, 40, .06);
+  --bong-lon: 0 10px 30px rgba(16, 24, 40, .18);
+  --bo-goc: 10px;
+}
+
+/*  NỀN TẢNG  */
+body {
+  background: var(--nen);
+  color: var(--chu);
+  font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14.5px;
+}
+a { color: var(--teal); }
+a:hover { color: var(--vang); }
+h1, h2, h3 { color: var(--navy); letter-spacing: .2px; }
+
+/*  HEADER  */
+header {
+  background: linear-gradient(90deg, var(--navy), var(--navy-2));
+  border-bottom: 3px solid var(--vang);
+  box-shadow: var(--bong);
+}
+header a, header .title, header .title a { color: #f3f4f6; }
+header a:hover { color: #e9c987; }
+header .logo a { font-weight: 700; letter-spacing: .5px; }
+header input[type="text"] {
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .25);
+  color: #fff;
+  border-radius: 6px;
+}
+
+/*  KHUNG NỘI DUNG & VIỀN  */
+section.page, .page-header + * { color: var(--chu); }
+.sidebar-container { background: transparent; }
+.sidebar-content, .panel, .accordion-content, .form-login,
+.table-list, table.table-striped {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: var(--bo-goc);
+  box-shadow: var(--bong);
+}
+.panel, .sidebar-content { padding: 14px 16px; }
+.page-header {
+  border-bottom: 2px solid var(--vien);
+  padding-bottom: 8px;
+}
+.page-header h2 {
+  border-left: 4px solid var(--vang);
+  padding-left: 10px;
+}
+
+/*  SIDEBAR  */
+.sidebar ul { border-left: 0; }
+.sidebar li a {
+  color: var(--chu);
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 3px solid transparent;
+}
+.sidebar li a:hover {
+  background: var(--vang-nhat);
+  color: var(--navy);
+}
+.sidebar li.active a {
+  background: var(--vang-nhat);
+  border-left-color: var(--vang);
+  color: var(--navy);
+  font-weight: 600;
+}
+
+/*  BẢNG DANH SÁCH (DASHBOARD)  */
+.table-list-header {
+  background: var(--navy);
+  color: #fff;
+  border-radius: var(--bo-goc) var(--bo-goc) 0 0;
+  padding: 8px 12px;
+}
+.table-list-header a { color: #e9c987; }
+.table-list-row {
+  border-bottom: 1px solid var(--vien);
+  padding: 8px 12px;
+  background: var(--the);
+}
+.table-list-row:nth-child(even) { background: #fafbfc; }
+.table-list-row:hover { background: var(--vang-nhat); }
+.accordion-title, .dashboard-table-link {
+  color: var(--navy);
+  font-weight: 600;
+}
+table th {
+  background: #eceff4;
+  color: var(--navy);
+  border-bottom: 2px solid var(--vien);
+}
+table td { border-bottom: 1px solid var(--vien); }
+
+/*  NÚT & Ô NHẬP  */
+.btn, button.btn, input[type="submit"] {
+  background: var(--the);
+  color: var(--navy);
+  border: 1px solid var(--vien);
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-weight: 600;
+  transition: all .15s ease;
+}
+.btn:hover { border-color: var(--vang); color: var(--vang); }
+.btn-blue, input[type="submit"].btn-blue {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+.btn-blue:hover { background: var(--vang); border-color: var(--vang); color: #fff; }
+.btn-red { background: var(--do); border-color: var(--do); color: #fff; }
+.btn-red:hover { background: #8c3331; color: #fff; }
+
+input[type="text"], input[type="password"], input[type="email"],
+input[type="number"], input[type="date"], select, textarea {
+  border: 1px solid var(--vien);
+  border-radius: 6px;
+  background: #fff;
+  padding: 8px 10px;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--vang);
+  box-shadow: 0 0 0 3px rgba(184, 137, 59, .18);
+}
+
+/*  BẢNG KANBAN 4 CỘT  */
+#board { border-spacing: 10px 0; }
+#board th.board-column-header {
+  background: var(--the);
+  color: var(--navy);
+  border: 1px solid var(--vien);
+  border-top: 4px solid var(--chu-phu);
+  border-radius: 8px 8px 0 0;
+  padding: 10px;
+  font-weight: 700;
+}
+/* Mỗi cột một màu điểm nhấn dịu */
+#board th.board-column-header:nth-child(1) { border-top-color: #6b7280; } /* Cần làm */
+#board th.board-column-header:nth-child(2) { border-top-color: #b8893b; } /* Đang làm */
+#board th.board-column-header:nth-child(3) { border-top-color: #5b6fb0; } /* Chờ duyệt */
+#board th.board-column-header:nth-child(4) { border-top-color: #2f7f86; } /* Hoàn thành */
+
+#board td.board-column {
+  background: #eceff4;
+  border: 1px solid var(--vien);
+  border-top: 0;
+  border-radius: 0 0 8px 8px;
+}
+.task-board {
+  background: var(--the);
+  border-radius: 8px;
+  box-shadow: var(--bong);
+  border-top: 1px solid var(--vien);
+  border-right: 1px solid var(--vien);
+  border-bottom: 1px solid var(--vien);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.task-board:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--bong-lon);
+}
+.task-board-title a { color: var(--navy); font-weight: 600; }
+.task-board-date-overdue { color: var(--do); font-weight: 600; }
+
+/*  TRANG ĐĂNG NHẬP (có ảnh nền)  */
+body:has(.form-login) {
+  background:
+    linear-gradient(135deg, rgba(27, 36, 56, .88), rgba(42, 53, 82, .72)),
+    url("../img/login-bg.jpg") center / cover no-repeat fixed,
+    var(--navy);
+}
+body:has(.form-login) header { display: none; }
+.form-login {
+  max-width: 400px;
+  margin: 9vh auto 0;
+  padding: 34px 32px;
+  border: 1px solid rgba(255, 255, 255, .5);
+  border-top: 4px solid var(--vang);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .97);
+  box-shadow: var(--bong-lon);
+}
+.form-login h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  border: 0;
+  padding: 0;
+}
+.form-login input[type="text"],
+.form-login input[type="password"] { width: 100%; }
+.form-login .form-actions .btn,
+.form-login button[type="submit"] {
+  width: 100%;
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+  padding: 11px;
+}
+.form-login .form-actions .btn:hover { background: var(--vang); border-color: var(--vang); }
+
+/*  PHỤ  */
+.alert { border-radius: 8px; border-left-width: 4px; }
+.alert-success { border-left-color: var(--teal); }
+.alert-error { border-left-color: var(--do); }
+.dropdown ul { border-radius: 8px; box-shadow: var(--bong-lon); border: 1px solid var(--vien); }
+/*  SỬA TƯƠNG PHẢN HEADER (bản vá v1.1)  */
+
+/* Logo KB: K màu vàng đồng nổi bật, B màu trắng */
+header .logo,
+header .logo a,
+header h1 .logo {
+  color: #ffffff !important;
+  font-weight: 800;
+}
+header .logo span:first-child,
+header .logo a span:first-child {
+  color: #e9c987 !important;
+}
+
+/* Chuông thông báo, dấu +, mũi tên dropdown, avatar */
+header .menus-container a,
+header .menus-container i,
+header .menus-container .fa,
+header .dropdown-menu,
+header .dropdown-menu i,
+header .dropdown-menu .fa,
+header a.dropdown-menu,
+header .web-notification-icon,
+header i.fa-bell,
+header i.fa-plus,
+header i.fa-caret-down {
+  color: #f3f4f6 !important;
+  opacity: 1 !important;
+}
+header .menus-container a:hover,
+header a.dropdown-menu:hover,
+header .web-notification-icon:hover {
+  color: #e9c987 !important;
+}
+
+/* Chấm báo có thông báo mới: đổi sang đỏ rượu sáng để nổi bật */
+header .web-notification-icon.unread,
+header .web-notification-icon.unread i {
+  color: #ff8a80 !important;
+}
+
+/* Avatar có viền sáng để tách khỏi nền */
+header .avatar img,
+header .avatar-letter {
+  border: 2px solid #e9c987;
+  border-radius: 50%;
+}
+
+/* Ô "Hiển thị một dự án khác": chữ rõ, nền trong suốt nhẹ */
+header select,
+header .chosen-container-single .chosen-single,
+header .select2-container--default .select2-selection--single {
+  background: rgba(255, 255, 255, .12) !important;
+  border: 1px solid rgba(255, 255, 255, .35) !important;
+  color: #ffffff !important;
+  border-radius: 6px;
+}
+header .chosen-container-single .chosen-single span,
+header .select2-selection__rendered {
+  color: #ffffff !important;
+}
+header input::placeholder { color: #cfd6e4 !important; opacity: 1; }
+
+/* Menu dropdown xổ xuống: nền trắng, chữ navy, rê chuột màu vàng nhạt */
+.dropdown ul li a,
+.dropdown-submenu-open li a {
+  color: var(--navy) !important;
+}
+.dropdown ul li a:hover {
+  background: var(--vang-nhat);
+  color: var(--navy) !important;
+}
+
